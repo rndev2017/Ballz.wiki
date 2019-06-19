@@ -1,8 +1,8 @@
 # High Scores
 <br/>
-1. Rohan Nagavardhan - 12
+1. 
 <br/>
-2. Mourya Chimpiri - 11
+2. 
 <br/>
 3.
 <br/>
