@@ -2,7 +2,7 @@
 ## Enter your scores here!
 
 <br/>
-1. 16 - Rohan Nagavardhan
+1. 17 - Rohan Nagavardhan
 <br/>
 2. 13 - Mourya Chimpiri
 <br/>
