@@ -6,7 +6,7 @@
 <br/>
 2. 41 - Shreya Chimpiri
 <br/>
-3. 18 - Rithik Sogal
+3. 21 - Rithik Sogal
 <br/>
 4. 16 - Nagavardhan Sogal
 <br/>
