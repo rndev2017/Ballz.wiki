@@ -6,7 +6,7 @@
 <br/>
 2. 41 - Shreya Chimpiri
 <br/>
-3. 17- Rao Chimpiri
+3. 18 - Rithik Sogal
 <br/>
 4. 15- Shreya Chimpiri
 <br/>
